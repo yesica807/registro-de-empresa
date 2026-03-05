@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KIAI - Registro Empresa</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <main class="container">
+        <form id="formKiai">
+            <div class="info-card-unificada">
+                
+                <div class="header-interno">
+                    <img src="./imagenes/logo.png" alt="Logo KIAI" class="kiai-logo-top">
+                    <h1 class="main-title">¡Somos Kiai!</h1>
+                    <p class="sub-text">La marca de la sonrisa - Registro de cuenta empresarial</p>
+                </div>
+
+                <h3 class="card-section-title">Datos Básicos</h3>
+                
+                <div class="form-grid">
+                    <div class="input-group">
+                        <label>Tipo de persona *</label>
+                        <select required>
+                            <option value="PJ">Persona Jurídica</option>
+                            <option value="PN">Persona Natural</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label>Documento / NIT *</label>
+                        <input type="text" placeholder="9013377519" required>
+                    </div>
+                    <div class="input-group small">
+                        <label>DV *</label>
+                        <input type="text" placeholder="9" required>
+                    </div>
+                </div>
+
+                <div class="form-grid mt-20">
+                    <div class="input-group">
+                        <label>Nombres *</label>
+                        <input type="text" placeholder="Nombres">
+                    </div>
+                    <div class="input-group">
+                        <label>Apellidos *</label>
+                        <input type="text" placeholder="Apellidos">
+                    </div>
+                    <div class="input-group">
+                        <label>Razón social *</label>
+                        <input type="text" placeholder="Razón Social">
+                    </div>
+                </div>
+
+                <div class="form-grid mt-20">
+                    <div class="input-group">
+                        <label>Correo Principal *</label>
+                        <input type="email" placeholder="ejemplo@correo.com">
+                    </div>
+                    <div class="input-group">
+                        <label>Correo de reenvío</label>
+                        <input type="email" placeholder="Copia de seguridad">
+                    </div>
+                    <div class="input-group">
+                        <label>Teléfono *</label>
+                        <input type="tel" placeholder="3000000000">
+                    </div>
+                </div>
+
+                <div class="form-grid mt-20">
+                    <div class="input-group">
+                        <label>Régimen tributario *</label>
+                        <select>
+                            <option>No responsable (49)</option>
+                            <option>Responsable (48)</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label>SuscCertificadoPropio</label>
+                        <select>
+                            <option value="0">No (0)</option>
+                            <option value="1">Sí (1)</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label>Obligaciones</label>
+                        <div class="tag-input-container" id="obligacionesWrapper">
+                            <input type="text" id="inputObligaciones" list="listaObligaciones" placeholder="Escriba o seleccione...">
+                            <datalist id="listaObligaciones">
+                                <option value="O-13 / Gran contribuyente">
+                                <option value="O-15 / Autorretenedor">
+                                <option value="O-23 / Agente de retención en el impuesto sobre las ventas">
+                                <option value="O-47 / Régimen simple de tributación">
+                                <option value="R-99-PN / No responsable">
+                            </datalist>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-grid mt-20">
+                    <div class="input-group">
+                        <label>País *</label>
+                        <select id="pais"><option>Colombia</option></select>
+                    </div>
+                    <div class="input-group">
+                        <label>Departamento *</label>
+                        <select id="estado"><option>Seleccione...</option></select>
+                    </div>
+                    <div class="input-group">
+                        <label>Ciudad *</label>
+                        <select id="ciudad"><option>Seleccione...</option></select>
+                    </div>
+                </div>
+
+                <div class="form-grid mt-20">
+                    <div class="input-group full">
+                        <label>Dirección exacta *</label>
+                        <input type="text" placeholder="Dirección completa">
+                    </div>
+                </div>
+
+                <div class="services-wrapper mt-30">
+                    <div class="services-checks">
+                        <label><input type="checkbox"> Kiai Facturación</label><br>
+                        <label><input type="checkbox"> Kiai Nómina</label><br>
+                        <label><input type="checkbox"> Kiai ERP</label>
+                    </div>
+                    <div class="dian-fields">
+                        <input type="text" class="teal-border mb-15" placeholder="TestId Facturación (DIAN)">
+                        <input type="text" class="teal-border" placeholder="TestId Empleador (DIAN)">
+                    </div>
+                </div>
+
+                <div class="terms-container mt-20">
+                    <label class="terms-label">
+                        <input type="checkbox" required> 
+                        Acepto los <a href="#">términos y condiciones</a> y la <a href="#">política de tratamiento de la información personal</a>
+                    </label>
+                </div>
+
+                <div class="submit-area-interna">
+                    <button type="submit" class="btn-orange-kiai">GUARDAR DATOS</button>
+                </div>
+
+                <div class="footer-copyright">
+                    <p>Derechos reservados © 2026</p>
+                    <img src="./imagenes/logo.png" alt="Logo chiquito" class="kiai-mini-logo">
+                </div>
+
+            </div> </form>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

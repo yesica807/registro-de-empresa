@@ -1,0 +1,125 @@
+:root {
+    --kiai-orange: #f37021; 
+    --kiai-teal: #74c1b4;   
+    --kiai-teal-dark: #5fa89b;
+    --kiai-teal-light: #e8f6f4;
+    --bg-gray: #f8f9fa;
+    --border-soft: #d1d8e0;
+}
+
+body { 
+    font-family: 'Poppins', sans-serif; 
+    background-color: var(--bg-gray); 
+    margin: 0; 
+    padding: 20px; 
+}
+
+.container { max-width: 950px; margin: 0 auto; }
+
+.info-card-unificada {
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+.header-interno { text-align: center; margin-bottom: 30px; }
+.kiai-logo-top { width: 120px; }
+.main-title { color: var(--kiai-orange); margin: 5px 0; font-weight: 700; }
+.sub-text { font-size: 13px; color: #7f8c8d; }
+
+.card-section-title { 
+    color: var(--kiai-teal); 
+    font-size: 14px; 
+    font-weight: 600;
+    margin-bottom: 20px;
+    border-bottom: 2px solid var(--kiai-teal-light);
+    padding-bottom: 5px;
+    display: inline-block;
+}
+
+.form-grid { display: flex; gap: 15px; flex-wrap: wrap; margin-bottom: 20px; }
+.input-group { flex: 1; min-width: 200px; display: flex; flex-direction: column; }
+.input-group.small { flex: 0.1; min-width: 60px; }
+.input-group.full { flex: 100%; }
+
+label { font-size: 11px; font-weight: 700; margin-bottom: 5px; color: #333; }
+
+input, select { 
+    padding: 10px; 
+    border: 1px solid var(--border-soft); 
+    border-radius: 8px; 
+    font-size: 13px; 
+    outline: none;
+}
+
+input:focus, select:focus { border-color: var(--kiai-teal); }
+
+.tag-input-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    border: 1px solid var(--border-soft);
+    border-radius: 8px;
+    padding: 5px 10px;
+    background: white;
+    min-height: 40px;
+    align-items: center;
+}
+
+#inputObligaciones { border: none !important; flex-grow: 1; outline: none; }
+
+.tag-badge-kiai {
+    background: var(--kiai-teal-light);
+    color: var(--kiai-teal);
+    padding: 4px 8px;
+    border-radius: 5px;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    border: 1px solid var(--kiai-teal);
+}
+
+.tag-badge-kiai span { cursor: pointer; font-weight: bold; }
+
+.services-wrapper { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+    margin-top: 30px; 
+    padding: 20px; 
+    background: #fafafa; 
+    border-radius: 12px; 
+}
+
+.teal-border { border: 1.5px solid var(--kiai-teal) !important; border-radius: 8px; }
+
+.submit-area-interna { text-align: center; margin-top: 35px; }
+
+.btn-orange-kiai {
+    background: var(--kiai-teal); 
+    color: white;
+    border: none;
+    padding: 16px 120px;
+    border-radius: 40px;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(116, 193, 180, 0.3);
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+}
+
+.btn-orange-kiai:hover {
+    background: var(--kiai-teal-dark);
+    transform: translateY(-2px);
+}
+
+.footer-copyright { text-align: center; margin-top: 25px; }
+.footer-copyright p { font-size: 11px; color: #888; margin-bottom: 5px; }
+.kiai-mini-logo { width: 35px; height: auto; opacity: 0.8; }
+
+.mt-20 { margin-top: 20px; }
+.mt-30 { margin-top: 30px; }
+.mb-15 { margin-bottom: 15px; }
